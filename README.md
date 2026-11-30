@@ -1,10 +1,4 @@
-# Zelda II: Super Donkey Link
-
-[Project showcase](https://pxpxpxp.github.io/zelda-ii-redux-snes/) · [Showcase source](index.html)
-
-Super Donkey Link is an experimental SNES visual overhaul featuring a redesigned Link and enhanced environments. It is separate from the normal Redux P1 preservation checkpoint documented below.
-
-## Zelda II Redux SNES — preservation checkpoint
+# Zelda II Redux SNES — preservation checkpoint
 
 Private preservation of original patch tooling and a **palette-only P1 TEST delta**. This is **not a complete Redux source release**, and the included patch is **not a full Redux conversion from a clean game**.
 
@@ -51,3 +45,7 @@ python tools/bps_delta.py YOUR_REQUIRED_BASE.sfc YOUR_P1_TARGET.sfc output.bps
 Use a BPS-capable patcher to save a playable output. Keep your original file and saves backed up. Never overwrite the only copy of your base.
 
 No ROMs, game assets, screenshots, SRAM, save states, memory dumps, copyrighted upstream source, or secrets are distributed here.
+
+## Separate visual overhaul
+
+See [Zelda II: Super Donkey Link](https://github.com/pxpxpxp/zelda-ii-super-donkey-link) for the independent graphical project.
