@@ -1,4 +1,10 @@
-# Zelda II Redux SNES — preservation checkpoint
+# Zelda II: Super Donkey Link
+
+[Project showcase](https://pxpxpxp.github.io/zelda-ii-redux-snes/) · [Showcase source](index.html)
+
+Super Donkey Link is an experimental SNES visual overhaul featuring a redesigned Link and enhanced environments. It is separate from the normal Redux P1 preservation checkpoint documented below.
+
+## Zelda II Redux SNES — preservation checkpoint
 
 Private preservation of original patch tooling and a **palette-only P1 TEST delta**. This is **not a complete Redux source release**, and the included patch is **not a full Redux conversion from a clean game**.
 
